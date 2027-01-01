@@ -1,3 +1,4 @@
+# fork-enable: manual touch to enable Actions
 name: sheng macOS lab
 
 on:
